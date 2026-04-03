@@ -1,0 +1,3 @@
+steps:
+  - image: test1.png
+    action: CLICK

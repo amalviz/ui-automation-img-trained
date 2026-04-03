@@ -1,0 +1,11 @@
+/Users/amalviswanath/Desktop/Projects/ImageAuto/navisworks-vision-mvp/src/main/java/com/navisworks/mvp/actions/ActionType.java
+/Users/amalviswanath/Desktop/Projects/ImageAuto/navisworks-vision-mvp/src/main/java/com/navisworks/mvp/actions/MouseDispatcher.java
+/Users/amalviswanath/Desktop/Projects/ImageAuto/navisworks-vision-mvp/src/main/java/com/navisworks/mvp/config/StepConfig.java
+/Users/amalviswanath/Desktop/Projects/ImageAuto/navisworks-vision-mvp/src/main/java/com/navisworks/mvp/config/StepsLoader.java
+/Users/amalviswanath/Desktop/Projects/ImageAuto/navisworks-vision-mvp/src/main/java/com/navisworks/mvp/engine/StepExecutionException.java
+/Users/amalviswanath/Desktop/Projects/ImageAuto/navisworks-vision-mvp/src/main/java/com/navisworks/mvp/engine/TestEngine.java
+/Users/amalviswanath/Desktop/Projects/ImageAuto/navisworks-vision-mvp/src/main/java/com/navisworks/mvp/vision/GreenMarkerDetector.java
+/Users/amalviswanath/Desktop/Projects/ImageAuto/navisworks-vision-mvp/src/main/java/com/navisworks/mvp/vision/MarkerNotFoundException.java
+/Users/amalviswanath/Desktop/Projects/ImageAuto/navisworks-vision-mvp/src/main/java/com/navisworks/mvp/vision/MarkerResult.java
+/Users/amalviswanath/Desktop/Projects/ImageAuto/navisworks-vision-mvp/src/main/java/com/navisworks/mvp/vision/RegionMatcher.java
+/Users/amalviswanath/Desktop/Projects/ImageAuto/navisworks-vision-mvp/src/main/java/com/navisworks/mvp/vision/ScreenCapture.java
